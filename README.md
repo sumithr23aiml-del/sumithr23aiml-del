@@ -1,148 +1,324 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sumithr23aiml-del/sumithr23aiml-del/main/github%20banner.png" alt="AI Banner" width="100%">
-</p>
-
-<h1 align="center">
-Hi 👋 I'm Sumith R
-</h1>
+<h1 align="center">Hi 👋, I'm Sumith R</h1>
 
 <h3 align="center">
-AI Engineer • Machine Learning • Generative AI • Computer Vision
+🚀 AI Engineer | Machine Learning Engineer | Computer Vision Developer | Generative AI Enthusiast
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&color=00FFAA&center=true&vCenter=true&width=700&lines=AI+Engineer;Machine+Learning+Enthusiast;Generative+AI+Developer;Computer+Vision+Engineer;Always+Learning+🚀">
+Building intelligent AI solutions that solve real-world problems using Machine Learning, Computer Vision, and Generative AI.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Machine+Learning+Developer;Computer+Vision+Engineer;Generative+AI+Developer;Python+Developer;Always+Learning+New+Technologies" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&style=for-the-badge"/>
 </p>
 
 ---
 
-# 🚀 About Me
+# 👨‍💻 About Me
 
-- 🔭 Currently building **AI-powered applications**, **LLM tools**, and **Computer Vision systems**
-- 🌱 Learning **RAG, AI Agents, LangGraph, MLOps, Kubernetes**
-- 👯 Looking to collaborate on **Open Source AI Projects**
-- 💬 Ask me about **Python, ML, OpenCV, LangChain, Deep Learning**
-- 🏐 College Volleyball Player
-- ⚡ Fun Fact: I love turning real-world problems into AI solutions.
+🎓 Final Year B.Tech Artificial Intelligence & Machine Learning Student
+
+💡 Passionate about designing AI-powered applications that solve real-world challenges.
+
+🚀 Interested in
+
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
+- Generative AI
+- Large Language Models (LLMs)
+- AI Agents
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- MLOps
+
+🌱 Currently Learning
+
+- LangChain
+- LlamaIndex
+- AI Agents
+- MCP (Model Context Protocol)
+- Docker
+- CI/CD
+- Production AI Systems
+
+💬 Ask me about
+
+- Python
+- Machine Learning
+- OpenCV
+- TensorFlow
+- Computer Vision
+- Generative AI
+- Django
+- AI Projects
 
 ---
 
-# 🌐 Connect with Me
+# 🚀 Current Focus
 
-<p align="left">
+✔ Building Production Ready AI Projects
 
-<a href="www.linkedin.com/in/sumithml">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
-</a>
+✔ Human Action Recognition
 
-<a href="https://mail.google.com/mail/u/2/#inbox">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail">
-</a>
+✔ AI Agent Development
 
-<a href="https://leetcode.com/u/sumithml/">
-<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode">
-</a>
+✔ Generative AI Applications
+
+✔ Computer Vision Systems
+
+✔ MLOps
+
+✔ System Design
+
+---
+
+# 💻 Programming Languages
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,html,css,javascript"/>
 
 </p>
 
 ---
 
-# 💻 Tech Stack
+# ⚙️ Frameworks & Libraries
 
-### Languages
+<p align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c)
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,django,flask"/>
 
-### AI & ML
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![Scikit Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn)
-
-### LLM
-
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface)
-
-### Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
+</p>
 
 ---
 
-# 🚀 Featured Projects
+# 📚 AI / ML Libraries
 
-⭐ **APISense AI**
+<p align="center">
 
-AI-powered API documentation analyzer that extracts endpoints and generates SDK wrappers.
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras"/>
+<img src="https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Librosa-FF9800?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLTK-4CAF50?style=for-the-badge"/>
 
----
-
-⭐ **AI Volleyball Foul Detection**
-
-Computer Vision project using MediaPipe and OpenCV for automatic foul detection.
-
----
-
-⭐ **AI Resume Analyzer**
-
-Analyzes resumes and matches them with job descriptions using NLP.
+</p>
 
 ---
 
-# 📊 GitHub Stats
+# 🤖 Generative AI
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=github_dark&show_icons=true)
+<p align="center">
+
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LlamaIndex-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-1E88E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-673AB7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-2E7D32?style=for-the-badge"/>
+
+</p>
+
+---
+
+# 🗄️ Database
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
+</p>
+
+---
+
+# ☁️ Tools & Technologies
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
+
+</p>
+
+---
+
+# 🧠 Core Skills
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
+- CNN
+- Transfer Learning
+- Feature Engineering
+- Data Preprocessing
+- Model Evaluation
+- OpenCV
+- TensorFlow
+- Scikit-Learn
+- Generative AI
+- Prompt Engineering
+- RAG
+- AI Agents
+- REST APIs
+- Django
+- Flask
+- SQL
+- Git
+- GitHub
+
+---
+
+# 📂 Featured Projects
+
+### 🏐 AI Volleyball Foul Detection System
+
+Real-time Computer Vision system that detects volleyball fouls using OpenCV and MediaPipe.
+
+---
+
+### 🎥 Human Action Recognition System
+
+Deep Learning application for recognizing human activities from live video streams.
+
+---
+
+### 🤖 Smart DevTool using Generative AI & RAG
+
+AI-powered API integration assistant that understands documentation and generates wrapper code automatically.
+
+---
+
+### 👁️ AI Tutor for Visually Impaired Students
+
+Speech Recognition + NLP + Text-to-Speech based intelligent learning assistant.
+
+---
+
+### 🐦 Automated Bird Species Identification
+
+CNN-based image classification system for identifying bird species.
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+
+</p>
 
 ---
 
 # 🔥 GitHub Streak
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark)
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+
+</p>
 
 ---
 
-# 📈 Top Languages
+# 📊 Contribution Graph
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark)
+<p align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
 
-# 🏆 GitHub Trophy
-
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark)
+</p>
 
 ---
 
-# 📈 Contribution Graph
+# 🏆 GitHub Trophies
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact)
+<p align="center">
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&margin-w=15&margin-h=15&row=2&column=4"/>
 
-# 👀 Profile Views
-
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge)
+</p>
 
 ---
 
-<h3 align="center">
+# 📚 Currently Learning
 
-⭐ Thanks for visiting my profile ⭐
+- Advanced Deep Learning
+- AI Agent Architectures
+- LangGraph
+- LLM Fine-Tuning
+- MLOps
+- Docker
+- Kubernetes
+- CI/CD for AI Applications
 
-</h3>
+---
+
+# 🎯 2026 Goals
+
+- 🚀 Build Production-Level AI Products
+- 🌍 Contribute to Open Source AI Projects
+- 🤖 Master Generative AI & AI Agents
+- 📖 Publish Technical Blogs
+- 💼 Secure an AI Engineer Role
+- ⭐ Reach 1000+ GitHub Contributions
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+---
+
+# ⚡ Fun Fact
+
+💡 I love transforming AI research into real-world applications that improve everyday life.
+
+---
+
+# 💭 Favorite Quote
+
+> **"The best way to predict the future is to build it with AI."**
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile! ⭐
+
+If you like my work, consider giving a ⭐ to my repositories.
+
+**Let's build the future with AI together! 🚀🤖**
+
+</div>
