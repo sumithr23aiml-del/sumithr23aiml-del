@@ -1,0 +1,98 @@
+{
+  "username": "sumithr23aiml-del",
+  "name": "SUMITH",
+  "role": "AI/ML & Generative AI Engineer",
+  "location": "Tamil Nadu, India",
+  "avatar": "profile/avatar.jpg.jpeg",
+  "about": [
+    "feat: building ClaimLens explainable claims settlement & Smart DevTool RAG SDK generator (2026)",
+    "feat: developed Human Action Recognition, AI Volleyball Foul Detection & Jarvis-V5 (2026)",
+    "feat: redesigned portfolio at sumithportfolio.vercel.app (2026)",
+    "init: started B.Tech in AI & Machine Learning (2023)"
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "LangGraph",
+    "Gemini API",
+    "Streamlit",
+    "FastAPI",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "SQLite",
+    "MySQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "Tailwind CSS",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "ClaimLens",
+      "url": "https://github.com/sumithr23aiml-del/ClaimLens",
+      "description": "Explainable motor and health claims processing using models for extraction and risk scoring with deterministic code for deductible, depreciation, limit, and co-insurance calculations.",
+      "language": "Python",
+      "tags": ["Claims AI", "Deterministic Pricing", "Document Extraction"]
+    },
+    {
+      "name": "Human-Action-Recognition-System",
+      "url": "https://github.com/sumithr23aiml-del/Human-Action-Recognition-System",
+      "description": "Computer vision system for recognizing human actions from video/visual inputs.",
+      "language": "Python",
+      "tags": ["Computer Vision", "Deep Learning", "Action Recognition"]
+    },
+    {
+      "name": "Smart-Devtool-For-API-Integration",
+      "url": "https://github.com/sumithr23aiml-del/Smart-Devtool-For-API-Integration",
+      "description": "Web app and backend engine that crawls raw API docs, builds a local RAG vector index, extracts endpoint schemas with LLMs, and generates Python and JavaScript SDK wrappers.",
+      "language": "Python",
+      "tags": ["RAG", "LLM", "SDK Generator"]
+    },
+    {
+      "name": "ai-volleyball-foul-detection",
+      "url": "https://github.com/sumithr23aiml-del/ai-volleyball-foul-detection",
+      "description": "AI-powered computer vision system for detecting volleyball fouls.",
+      "language": "Python",
+      "tags": ["Computer Vision", "Sports AI", "Object Detection"]
+    },
+    {
+      "name": "data-download-duplication-alert-system",
+      "url": "https://github.com/sumithr23aiml-del/data-download-duplication-alert-system",
+      "description": "Console-based file upload and duplicate detection system using MD5 hashing and MySQL to prevent redundant storage and log duplicates.",
+      "language": "Python",
+      "tags": ["Python", "MySQL", "MD5"]
+    },
+    {
+      "name": "Jarvis-V5",
+      "url": "https://github.com/sumithr23aiml-del/Jarvis-V5",
+      "description": "AI assistant project (version 5).",
+      "language": "Python",
+      "tags": ["AI Assistant", "Automation"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@sumith_vb",
+      "url": "https://www.instagram.com/sumith_vb/"
+    },
+    {
+      "name": "GitHub",
+      "handle": "sumithr23aiml-del",
+      "url": "https://github.com/sumithr23aiml-del"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "sumithml",
+      "url": "https://www.linkedin.com/in/sumithml/"
+    },
+    {
+      "name": "Email",
+      "handle": "sumithr23aiml@gmail.com",
+      "url": "mailto:sumithr23aiml@gmail.com"
+    }
+  ]
+}
